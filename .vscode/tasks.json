@@ -1,0 +1,12 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Run Mental Health Buddy",
+            "type": "shell",
+            "command": "python mental_health_buddy.py",
+            "group": "build",
+            "problemMatcher": []
+        }
+    ]
+}
